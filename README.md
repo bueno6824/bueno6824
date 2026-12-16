@@ -1,4 +1,4 @@
-👋 Hola, soy Miguel Ángel Bueno Montelongo
+#👋 Hola, soy Miguel Ángel Bueno Montelongo
 Estudiante de Ingeniería en Sistemas Computacionales en la UVEG, en mi etapa final (40 de 41 materias, solo me falta la Estadía Profesional), desde León, Guanajuato, México.
 Estoy en transición del retail a la tecnología y busco mi primera oportunidad en desarrollo de software, QA o TI, donde pueda aplicar lo que he construido en proyectos reales y seguir aprendiendo en equipo.
 🚀 Proyectos
